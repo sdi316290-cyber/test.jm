@@ -5,7 +5,8 @@ import { FontFamily, FontSize, MaxContentWidth, Radius, Spacing } from '@/consta
 import { useThemeColors } from '@/hooks/use-theme';
 
 /**
- * 1단계 확인용 화면. 3단계에서 인증 라우트가 붙으면 실제 할 일 목록으로 교체된다.
+ * 1단계 확인용 화면. 웹/iOS/Android에서 앱이 뜨는지만 본다.
+ * 3단계에서 실제 할 일 목록 화면으로 교체된다.
  */
 export default function HomeScreen() {
   const colors = useThemeColors();
@@ -16,13 +17,14 @@ export default function HomeScreen() {
       <View style={styles.content}>
         <Text style={[styles.title, { color: colors.text }]}>할 일 관리</Text>
         <Text style={[styles.subtitle, { color: colors.textSecondary }]}>
-          프로젝트 초기 설정이 끝났습니다. 다음 단계에서 Supabase 스키마와 인증을 붙입니다.
+          프로젝트 초기 설정이 끝났습니다. 다음 단계에서 로컬 저장 계층을 붙입니다.
         </Text>
 
         <View style={[styles.card, { backgroundColor: colors.surface, borderColor: colors.border }]}>
           <Row label="플랫폼" value={Platform.OS} />
           <Row label="라우터" value="Expo Router" />
           <Row label="렌더링" value={Platform.OS === 'web' ? '정적 웹 (output: static)' : '네이티브'} />
+          <Row label="저장소" value="기기 내부 (AsyncStorage)" />
         </View>
       </View>
     </View>

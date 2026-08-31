@@ -30,10 +30,9 @@ yarn-error.*
 .DS_Store
 *.pem
 
-# local env files — .env.example 외에는 절대 커밋하지 않는다
+# local env files
 .env
 .env.*
-!.env.example
 
 # typescript
 *.tsbuildinfo
