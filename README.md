@@ -75,7 +75,7 @@ src/
 
 - [x] 0. Expo SDK / Expo Router / Supabase JS 권장 버전 확인
 - [x] 1. 프로젝트 초기화 + 폴더 구조 + TypeScript + 웹/iOS/Android 빌드 확인
-- [ ] 2. `supabase/schema.sql` (테이블 + RLS 정책 + updated_at 트리거)
+- [x] 2. `supabase/schema.sql` (테이블 + RLS 정책 + updated_at 트리거) — [문서](./supabase/README.md)
 - [ ] 3. 인증 (이메일/비밀번호, 세션 유지, 라우트 보호)
 - [ ] 4. 할 일 CRUD
 - [ ] 5. 오프라인 캐시 + 낙관적 업데이트
